@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Project-specific
+poubelle/
+experiments/__pycache__/
+*.csv
+!experiments/report_*.md
+!experiments/review_*.md
+
+# Generated figures
+examples/*.png
+experiments/*.png
